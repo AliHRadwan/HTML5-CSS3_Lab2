@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5-CSS3 Day2</title>
+    <link href="./images/favicon.ico" rel="icon" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="./styles/bootstrap.min.css" rel="stylesheet">
+    <link href="./styles/style.css" rel="stylesheet">
+    <script src="./scripts/bootstrap.min.js" defer></script>
+    <script src="./scripts/script.js" defer></script>
+</head>
+
+<body>
+    <div class="wrapper">
+        <header class="header flex-col">
+            <div class="header-section1 flex-ro">
+                <img id="brand-logo" class="logo" src="./images/logo.png" alt="brand logo">
+
+                <div class="section1-links flex-col">
+                    <ul class="links-row1 sign-row flex-ro">
+                        <li><a href="">SIGN IN</a></li>
+                        <li><a href="">CREATE AN ACCOUNT</a></li>
+                        <li><a href="">FIND A PIZZA HUT</a></li>
+                        <li class="language"><a href="">عربي</a></li>
+                    </ul>
+
+                    <div class="links-row2 flex-ro">
+                        <img id="phone-icon" class="logo" src="./images/phone-icon.png" alt="phone call icon">
+                        <h3>CALL US - 19000</h3>
+                        <img id="halal-icon" class="logo" src="./images/halal.png" alt="halal food icon">
+                    </div>
+                </div>
+            </div>
+
+            <div class="header-section2 flex-ro">
+                <ul class="links-row3 flex-ro">
+                    <li class="category-item categories"><a href="#">PIZZA</a></li>
+                    <li class="category-item categories"><a href="#">STARTERS</a></li>
+                    <li class="category-item categories"><a href="#">SALADS</a></li>
+                    <li id="more" class="category-item">
+                        <a id="more-text" href="#">MORE<span class="arrow-down"></span></a>
+                        <ul id="subcategory" class="subcategory">
+                            <li class="subcategory-item"><a href="#">DESSERTS</a></li>
+                            <li class="subcategory-item"><a href="#">DRINKS</a></li>
+                            <li class="subcategory-item"><a href="#">SANDWICHES</a></li>
+                            <li class="subcategory-item"><a href="#">APPETIZERS</a></li>
+                        </ul>
+                    </li>
+                    <li id="deals" class="category-item"><a href="#">DEALS</a></li>
+                </ul>
+                <div class="links-row3-h">
+                    <h3><a href="#">START YOUR ORDER</a></h3>
+                </div>
+            </div>
+
+            <div class="header-section3 flex-col">
+                <ul class="links-row4 flex-ro">
+                    <div id="all" class="list-with-underline flex-col">
+                        <li><a href="#">ALL</a></li>
+                        <span class="list-underline active"></span>
+                    </div>
+                    <div id="beef" class="list-with-underline flex-col">
+                        <li><a href="#">BEEF</a></li>
+                        <span class="list-underline"></span>
+                    </div>
+                    <div id="chicken" class="list-with-underline flex-col">
+                        <li><a href="#">CHICKEN</a></li>
+                        <span class="list-underline"></span>
+                    </div>
+                    <div id="vegetarian" class="list-with-underline flex-col">
+                        <li><a href="#">VEGETARIAN</a></li>
+                        <span class="list-underline"></span>
+                    </div>
+                    <div id="speciality" class="list-with-underline flex-col">
+                        <li><a href="#">SPECIALITY</a></li>
+                        <span class="list-underline"></span>
+                    </div>
+                    <div id="extreme" class="list-with-underline flex-col">
+                        <li><a href="#">EXTREME PIZZA</a></li>
+                        <span class="list-underline"></span>
+                    </div>
+                    <div id="sea-food" class="list-with-underline flex-col">
+                        <li><a href="#">SEA FOOD</a></li>
+                        <span class="list-underline"></span>
+                    </div>
+                </ul>
+            </div>
+        </header>
+        <main class="content">
+            <div class="products flex-ro">
+
+                <div class="product flex-ro">
+                    <div class="img-price flex-col">
+                        <img src="./images/p1.png" alt="pizza1">
+                        <h3>EGP 75.88</h3>
+                    </div>
+                    <div class="details flex-col">
+                        <div class="name-desc">
+                            <h2>SUPER SUPREME</h2>
+                            <p>Our famous combination of Beef Pepperoni, juicy Beef, Mushrooms, Green Peppers, Onions, Black
+                            Olives and melting mozzarella cheese.</p>
+                        </div>
+                        <div class="select-size flex-ro">
+                            <select class="dropdown-pan" name="dropdown-pan">
+                                <option value="pan">Pan</option>
+                                <option value="cheesy">Cheesy Bites</option>
+                                <option value="glutenfree">Gluten-Free</option>
+                            </select>
+                            <select class="dropdown-size" name="dropdown-size">
+                                <option value="small">Small</option>
+                                <option value="medium" selected>Medium</option>
+                                <option value="large">Large</option>
+                            </select>
+                        </div>
+                        <div class="cart-div flex-ro">
+                            <button class="customise">CUSTOMISE</button>
+                            <button class="cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product flex-ro">
+                    <div class="img-price flex-col">
+                        <img src="./images/p2.png" alt="pizza1">
+                        <h3>EGP 64.47</h3>
+                    </div>
+                    <div class="details flex-col">
+                        <div class="name-desc">
+                            <h2>CLASSIC PEPPERONI</h2>
+                            <p>One of our all time specialties. A meaty of Pepperoni, Mushroom, Black Olives, mozzarella cheese and tomato sauce.</p>
+                        </div>
+                        <div class="select-size flex-ro">
+                            <select class="dropdown-pan" name="dropdown-pan">
+                                <option value="pan">Pan</option>
+                                <option value="cheesy">Cheesy Bites</option>
+                                <option value="glutenfree">Gluten-Free</option>
+                            </select>
+                            <select class="dropdown-size" name="dropdown-size">
+                                <option value="small">Small</option>
+                                <option value="medium" selected>Medium</option>
+                                <option value="large">Large</option>
+                            </select>
+                        </div>
+                        <div class="cart-div flex-ro">
+                            <button class="customise">CUSTOMISE</button>
+                            <button class="cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product flex-ro">
+                    <div class="img-price flex-col">
+                        <img src="./images/p3.png" alt="pizza1">
+                        <h3>EGP 75.88</h3>
+                    </div>
+                    <div class="details flex-col">
+                        <div class="name-desc">
+                            <h2>CHICKEN SUPREME</h2>
+                            <p>The ultimate mix of Chicken together with Mushrooms, Red Onions, Green Peppers, fresh Tomatoes, Olives and melting mozzarella cheese.</p>
+                        </div>
+                        <div class="select-size flex-ro">
+                            <select class="dropdown-pan" name="dropdown-pan">
+                                <option value="pan">Pan</option>
+                                <option value="cheesy">Cheesy Bites</option>
+                                <option value="glutenfree">Gluten-Free</option>
+                            </select>
+                            <select class="dropdown-size" name="dropdown-size">
+                                <option value="small">Small</option>
+                                <option value="medium" selected>Medium</option>
+                                <option value="large">Large</option>
+                            </select>
+                        </div>
+                        <div class="cart-div flex-ro">
+                            <button class="customise">CUSTOMISE</button>
+                            <button class="cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product flex-ro">
+                    <div class="img-price flex-col">
+                        <img src="./images/p4.png" alt="pizza1">
+                        <h3>EGP 110.53</h3>
+                    </div>
+                    <div class="details flex-col">
+                        <div class="name-desc">
+                            <h2>SPICY CHICKEN RANCH</h2>
+                            <p>Grilled Chicken, fresh tomatoes, mushroom and green Jalapeño peppers with a drizzle of thick Peri Peri sauce.</p>
+                        </div>
+                        <div class="select-size flex-ro">
+                            <select class="dropdown-pan" name="dropdown-pan">
+                                <option value="pan">Pan</option>
+                                <option value="cheesy">Cheesy Bites</option>
+                                <option value="glutenfree">Gluten-Free</option>
+                            </select>
+                            <select class="dropdown-size" name="dropdown-size">
+                                <option value="small">Small</option>
+                                <option value="medium" selected>Medium</option>
+                                <option value="large">Large</option>
+                            </select>
+                        </div>
+                        <div class="cart-div flex-ro">
+                            <button class="customise">CUSTOMISE</button>
+                            <button class="cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer class="footer">
+        </footer>
+    </div>
+</body>
+
+</html>
